@@ -1,1 +1,1 @@
-[Usr Story](https://github.com/social-networking-site/cse327)
+![user profile](https://github.com/social-networking-site/cse327/blob/master/327.jpg)
