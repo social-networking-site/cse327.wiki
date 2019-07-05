@@ -1,1 +1,1 @@
-![user profile](https://github.com/social-networking-site/cse327/blob/master/327.jpg)
+![Chat](https://github.com/social-networking-site/cse327/blob/master/327.m.jpg)![user profile](https://github.com/social-networking-site/cse327/blob/master/327.jpg)
