@@ -1,2 +1,1 @@
-327.jpg
-User story of the project social networking site!!
+![User profile](https://github.com/social-networking-site/cse327)
