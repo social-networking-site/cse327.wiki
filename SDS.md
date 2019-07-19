@@ -1,1 +1,1 @@
-[https://github.com/social-networking-site/cse327/blob/master/Final%20SDS.pdf](SDS)
+[https://raw.githubusercontent.com/social-networking-site/cse327/6f83061643cb9994951e108a90bd55e92d6ed007/Final%20SDS.pdf](SDS)
