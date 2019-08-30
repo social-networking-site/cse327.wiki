@@ -1,1 +1,1 @@
-[Coding standard]
+[Coding standard][CODING STANDARD](https://github.com/social-networking-site/cse327/blob/master/CODING%20STANDARD.docx)
